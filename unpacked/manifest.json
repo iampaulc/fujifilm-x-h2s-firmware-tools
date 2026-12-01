@@ -1,0 +1,30 @@
+{
+  "model": "X-H2S",
+  "slug": "x-h2s",
+  "processor": "Unknown",
+  "file": "FWUP0027.DAT",
+  "version": "7.49",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "098270b2675b877a6f1c87e01398523598551677e7d1ba0c9cb7dbd67553fc67",
+  "streams": [
+    {
+      "file": "stream_00_0x300274.bin",
+      "offsetHex": "0x300274",
+      "wordBits": 64,
+      "baseHex": "0x1421000",
+      "entryHex": "0x18017fc",
+      "gzName": "stream_00_0x300274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x840274.bin",
+      "offsetHex": "0x840274",
+      "wordBits": 64,
+      "baseHex": "0x2cca000",
+      "entryHex": "0x2d0efa4",
+      "gzName": "stream_01_0x840274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
